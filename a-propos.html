@@ -1,57 +1,116 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>À propos – Portfolio</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>À propos - Mon Site</title>
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            overflow-x: hidden;
+        }
+        header {
+            background: linear-gradient(135deg, #333, #555);
+            color: white;
+            padding: 10px 0;
+            text-align: center;
+            position: relative;
+        }
+        .logo {
+            position: absolute;
+            top: 10px;
+            left: 20px;
+            height: 50px;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        nav ul li {
+            display: inline;
+            margin: 0 15px;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        nav ul li a:hover {
+            color: #aaa;
+            animation: navHover 0.3s ease;
+        }
+        @keyframes navHover {
+            from { transform: scale(1); }
+            to { transform: scale(1.1); }
+        }
+        .container {
+            max-width: 800px;
+            margin: 80px auto 100px;
+            padding: 20px;
+            background-color: white;
+            box-shadow: 0 0 20px rgba(0,0,0,0.1);
+            border-radius: 10px;
+            animation: fadeIn 1s ease-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        h2 {
+            animation: slideIn 1s ease-out;
+        }
+        @keyframes slideIn {
+            from { transform: translateX(-50px); opacity: 0; }
+            to { transform: translateX(0); opacity: 1; }
+        }
+        p {
+            line-height: 1.6;
+        }
+        ul {
+            line-height: 1.8;
+        }
+        footer {
+            text-align: center;
+            padding: 15px 0;
+            background: linear-gradient(135deg, #333, #555);
+            color: white;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+            animation: footerRise 2s ease-in;
+        }
+        @keyframes footerRise {
+            from { transform: translateY(100%); }
+            to { transform: translateY(0); }
+        }
+    </style>
 </head>
 <body>
-
-<div class="background-shapes">
-  <div class="shape"></div>
-  <div class="shape"></div>
-  <div class="shape"></div>
-</div>
-
-<header id="header">
-  <h1>Daniel</h1>
-  <div class="menu-toggle" id="menu-toggle">
-    &#9776; <!-- Symbole hamburger -->
-  </div>
-
-  <!-- Menu de navigation -->
-  <nav id="nav-menu">
-    <a href="index.html">Accueil</a>
-    <a href="a-propos.html">À propos</a>
-    <a href="projets.html">Projets</a>
-    <a href="competences.html">Compétences</a>
-    <a href="contact.html">Contact</a>
-  </nav>
-</header>
-
-<main class="main-content">
-  <section>
-    <h2>À propos de moi</h2>
-    <p>Depuis que je suis enfant, je suis passionné par l’électronique et la création. 
-      Très vite, j’ai découvert l’art du montage photo et vidéo, où je peux exprimer toute ma créativité. 
-      Aujourd'hui, je développe aussi des sites web, construisant des univers uniques avec mes idées.
-       Chaque jour, je transforme ma passion en projets concrets qui me ressemblent.</p>
-  </section>
-
-  <section>
-    <h2>Galerie À propos</h2>
-    <div class="gallery">
-      <div class="image-wrapper">
-        <img src="images/photo-daniel.jpg" alt="Image 1">
-        <p>Entre deux circuits électriques et trois lignes de code, voici Daniel en pleine réflexion existentielle : 
-          'Est-ce que mon café est aussi optimisé que mon site web ?
-          ' 😎⚡ Toujours prêt à brancher son imagination sur prise 220 volts !</p>
-      </div>
+    <header>
+        <img src="images/logo/logo.png" alt="Logo du site" class="logo">
+        <h1>À propos de moi</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="about.html">À propos</a></li>
+                <li><a href="skills.html">Compétences</a></li>
+                <li><a href="projects.html">Projets</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="container">
+        <h2>Qui suis-je ?</h2>
+        <p>Je suis passionné par le développement web, l'électronique et la création vidéo.</p>
     </div>
-  </section>
-
-</main>
-     <script src="script.js"></script>
+    <footer>
+        <p>&copy; 2024 Mon Site. Tous droits réservés.</p>
+    </footer>
 </body>
 </html>
